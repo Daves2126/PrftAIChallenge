@@ -1,0 +1,6 @@
+@PrftAIChallenge_HostAddress = http://localhost:5043
+
+GET {{PrftAIChallenge_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

@@ -1,0 +1,164 @@
+﻿{
+  "SuraSpecialists": {
+    "GeneralMedicalSpecialties": [
+      {
+        "specialtyCode": "GMED",
+        "specialty": "General Medicine",
+        "description": "First point of care for diagnosing and treating common illnesses."
+      },
+      {
+        "specialtyCode": "FMED",
+        "specialty": "Family Medicine",
+        "description": "Comprehensive care for patients of all ages within the family unit."
+      },
+      {
+        "specialtyCode": "IMED",
+        "specialty": "Internal Medicine",
+        "description": "Diagnosis and treatment of diseases in adults, especially chronic or complex ones."
+      },
+      {
+        "specialtyCode": "PED",
+        "specialty": "Pediatrics",
+        "description": "Medical care for babies, children, and adolescents."
+      },
+      {
+        "specialtyCode": "GERI",
+        "specialty": "Geriatrics",
+        "description": "Health management for older adults (senior citizens)."
+      }
+    ],
+    "MentalHealth": [
+      {
+        "specialtyCode": "PSY",
+        "specialty": "Psychology",
+        "description": "Evaluation, diagnosis, and treatment of emotional, cognitive, and behavioral disorders to promote mental well-being."
+      }
+    ],
+    "CardiologyAndRespiratory": [
+      {
+        "specialtyCode": "CARD",
+        "specialty": "Cardiology",
+        "description": "Diagnosis and treatment of heart and blood vessel diseases."
+      },
+      {
+        "specialtyCode": "PCAR",
+        "specialty": "Pediatric Cardiology",
+        "description": "Heart diseases in children."
+      }
+    ],
+    "NervousSystem": [
+      {
+        "specialtyCode": "NEUR",
+        "specialty": "Neurology",
+        "description": "Diagnosis and management of brain and nervous system disorders."
+      },
+      {
+        "specialtyCode": "PNEU",
+        "specialty": "Pediatric Neurology",
+        "description": "Neurological diseases in children."
+      }
+    ],
+    "MusculoskeletalSystem": [
+      {
+        "specialtyCode": "ORTH",
+        "specialty": "Orthopedics",
+        "description": "Management of bone, muscle, and joint injuries."
+      },
+      {
+        "specialtyCode": "RHEU",
+        "specialty": "Rheumatology",
+        "description": "Autoimmune and joint diseases like arthritis."
+      },
+      {
+        "specialtyCode": "REHA",
+        "specialty": "Physical Medicine & Rehabilitation",
+        "description": "Physical rehab after injury or illness."
+      }
+    ],
+    "DigestiveAndMetabolic": [
+      {
+        "specialtyCode": "GAST",
+        "specialty": "Gastroenterology",
+        "description": "Disorders of the digestive system."
+      },
+      {
+        "specialtyCode": "HEP",
+        "specialty": "Hepatology",
+        "description": "Diseases of the liver."
+      },
+      {
+        "specialtyCode": "ENDO",
+        "specialty": "Endocrinology",
+        "description": "Hormonal problems like diabetes or thyroid disorders."
+      },
+      {
+        "specialtyCode": "NUTR",
+        "specialty": "Clinical Nutrition",
+        "description": "Medical management of diet and metabolism."
+      }
+    ],
+    "MaternalAndChildHealth": [
+      {
+        "specialtyCode": "GYN",
+        "specialty": "Gynecology",
+        "description": "Health of the female reproductive system."
+      },
+      {
+        "specialtyCode": "OBS",
+        "specialty": "Obstetrics",
+        "description": "Medical care during pregnancy and childbirth."
+      }
+    ],
+    "SensoryOrgans": [
+      {
+        "specialtyCode": "OPHT",
+        "specialty": "Ophthalmology",
+        "description": "Eye health and treatment of eye diseases."
+      },
+      {
+        "specialtyCode": "ENT",
+        "specialty": "Otolaryngology (ENT)",
+        "description": "Issues with ears, nose, and throat."
+      },
+      {
+        "specialtyCode": "AUD",
+        "specialty": "Audiology",
+        "description": "Evaluation and treatment of hearing disorders."
+      }
+    ],
+    "SkinAndImmuneSystem": [
+      {
+        "specialtyCode": "DER",
+        "specialty": "Dermatology",
+        "description": "Diseases of the skin, nails, and hair."
+      },
+      {
+        "specialtyCode": "ALLR",
+        "specialty": "Allergology",
+        "description": "Evaluation and treatment of allergies."
+      },
+      {
+        "specialtyCode": "IMM",
+        "specialty": "Clinical Immunology",
+        "description": "Disorders of the immune system."
+      }
+    ],
+    "OtherSpecialists": [
+      {
+        "specialtyCode": "UROL",
+        "specialty": "Urology",
+        "description": "Diseases of the urinary system and male reproductive system."
+      },
+      {
+        "specialtyCode": "ONC",
+        "specialty": "Oncology",
+        "description": "Diagnosis and treatment of cancer."
+      },
+      {
+        "specialtyCode": "PAIN",
+        "specialty": "Pain Medicine",
+        "description": "Treatment of chronic and acute pain."
+      }
+    ]
+  }
+}
